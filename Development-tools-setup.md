@@ -56,3 +56,11 @@ source ~/.bashr
 Sources:  
 https://github.com/yyuu/pyenv  
 https://github.com/yyuu/pyenv-virtualenv  
+
+## Install Robot Framework and extendedselenium2library
+
+```
+# Install with pip
+pip install robotframework
+pip install robotframework-extendedselenium2library
+```
