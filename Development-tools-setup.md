@@ -8,6 +8,9 @@ git config --global credential.helper store
 
 Note: With `store` option the username and password are stored in **plaintext** on your computer.
 
+Source:  
+https://git-scm.com/book/en/v2/Git-Tools-Credential-Storage
+
 ## Install Ionic
 
 With Ubuntu 14.04 package manager:
@@ -65,6 +68,10 @@ pip install robotframework
 pip install robotframework-extendedselenium2library
 ```
 
+Sources:  
+https://github.com/robotframework/robotframework/blob/master/INSTALL.rst#installing-with-pip  
+https://github.com/rickypc/robotframework-extendedselenium2library#installation
+
 ## Install Oracle Java 8
 
 In Ubuntu 14.04:
@@ -77,3 +84,5 @@ sudo apt-get install oracle-java8-installer
 # Check installation
 java -version
 ```
+Source:  
+http://www.webupd8.org/2012/09/install-oracle-java-8-in-ubuntu-via-ppa.html
