@@ -2,7 +2,7 @@
 
 You can store git credentials with
 
-```
+```shell
 git config --global credential.helper store
 ```
 
@@ -15,7 +15,7 @@ https://git-scm.com/book/en/v2/Git-Tools-Credential-Storage
 
 With Ubuntu 14.04 package manager:
 
-```
+```shell
 # Install Node.js 4.x
 curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
 sudo apt-get install -y nodejs
@@ -32,7 +32,7 @@ http://ionicframework.com/getting-started/
 
 Pyenv and virtualenv are used to install separated development environments that can have different versions of python installed and also different additional packages.
 
-```
+```shell
 # Install pyenv
 git clone https://github.com/yyuu/pyenv.git ~/.pyenv
 
@@ -62,7 +62,7 @@ https://github.com/yyuu/pyenv-virtualenv
 
 ## Install Robot Framework and extendedselenium2library
 
-```
+```shell
 # Install with pip
 pip install robotframework
 pip install robotframework-extendedselenium2library
@@ -76,7 +76,7 @@ https://github.com/rickypc/robotframework-extendedselenium2library#installation
 
 In Ubuntu 14.04:
 
-```
+```shell
 sudo add-apt-repository ppa:webupd8team/java
 sudo apt-get update
 sudo apt-get install oracle-java8-installer
