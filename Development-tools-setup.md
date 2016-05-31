@@ -16,3 +16,33 @@ https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-di
 http://ionicframework.com/getting-started/
 
 ## Install pyenv and virtualenv
+
+Pyenv and virtualenv are used to install separated development environments that can have different versions of python installed and also diffrent additional packages.
+
+```
+# Install pyenv
+git clone https://github.com/yyuu/pyenv.git ~/.pyenv
+
+# Add PYENV_ROOT to path
+echo 'export PYENV_ROOT="$HOME/.pyenv"' >> ~/.bashrc
+echo 'export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.bashrc
+
+# Enable autocomplete for pyenv
+echo 'eval "$(pyenv init -)"' >> ~/.bashrc
+
+# Restart shell
+source ~/.bashr
+
+# Install pyenv-virtualenv
+git clone https://github.com/yyuu/pyenv-virtualenv.git ~/.pyenv/plugins/pyenv-virtualenv
+
+# Enable automatic activation of virtualenv (optional)
+echo 'eval "$(pyenv virtualenv-init -)"' >> ~/.bash_profile
+
+# Restart shell
+source ~/.bashr
+```
+
+Sources:  
+https://github.com/yyuu/pyenv  
+https://github.com/yyuu/pyenv-virtualenv  
