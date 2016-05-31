@@ -1,3 +1,13 @@
+## Store Git credentials
+
+You can store git credentials with
+
+```
+git config --global credential.helper store
+```
+
+Note: With `store` option the username and password are stored in *plaintext* on your computer.
+
 ## Install Ionic
 
 With Ubuntu 14.04 package manager:
@@ -17,7 +27,7 @@ http://ionicframework.com/getting-started/
 
 ## Install pyenv and virtualenv
 
-Pyenv and virtualenv are used to install separated development environments that can have different versions of python installed and also diffrent additional packages.
+Pyenv and virtualenv are used to install separated development environments that can have different versions of python installed and also different additional packages.
 
 ```
 # Install pyenv
