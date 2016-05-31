@@ -6,7 +6,7 @@ You can store git credentials with
 git config --global credential.helper store
 ```
 
-Note: With `store` option the username and password are stored in *plaintext* on your computer.
+Note: With `store` option the username and password are stored in **plaintext** on your computer.
 
 ## Install Ionic
 
