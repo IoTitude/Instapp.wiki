@@ -64,3 +64,16 @@ https://github.com/yyuu/pyenv-virtualenv
 pip install robotframework
 pip install robotframework-extendedselenium2library
 ```
+
+## Install Oracle Java 8
+
+In Ubuntu 14.04:
+
+```
+sudo add-apt-repository ppa:webupd8team/java
+sudo apt-get update
+sudo apt-get install oracle-java8-installer
+
+# Check installation
+java -version
+```
