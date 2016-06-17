@@ -17,10 +17,15 @@ Data that is stored on BaasBox and it's noSQL OrientDB. The data is split into c
   },
   "sensor-height": 0,
   "enabled": false,
-  "status": 1
+  "status": 1,
+  "sw-version": "version-of-currents-software",
+  "sensors": {
+
+  }
 }
 ```
 
 * `sensor-height` in millimeters. Entered on installation.
 * `enabled` is the metering unit enabled for reading
 * `status` metering unit status; running, battery low, etc...
+* `sensors` list of sensors used by the KaMU
