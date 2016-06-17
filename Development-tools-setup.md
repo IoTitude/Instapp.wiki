@@ -28,6 +28,19 @@ Sources:
 https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions  
 http://ionicframework.com/getting-started/
 
+## Install BaasBox
+
+```shell
+# Requires Java 8
+wget --content-disposition http://www.baasbox.com/download/baasbox-stable.zip
+unzip baasbox*.zip
+rm baasbox*.zip
+mv baasbox-*/ baasbox/
+cd baasbox/
+chmod +x ./start
+start
+```
+
 ## Install pyenv and virtualenv
 
 Pyenv and virtualenv are used to install separated development environments that can have different versions of python installed and also different additional packages.
