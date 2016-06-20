@@ -10,10 +10,16 @@
 
 ## Users
 
-- KaMU
-- KAAadmin
-- Office Installer
-- Field Installer
+| User | Description | Permissions |
+| :--- | :--- | :--- |
+| KaMU | Common user for metering units | AdminHash: read |
+| KAAadmin |  | Master: read/write |
+| Office Installer |  | Master: read/write, TaskList(s), read/write (create) |
+| Field Installer |  | TaskList: read |
+
+## Roles
+
+Roles can be the same as users for now. Later current users could become the roles and new users should be added.
 
 ## Plugins
 
