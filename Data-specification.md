@@ -9,16 +9,16 @@ Data that is stored on BaasBox and it's noSQL OrientDB. The data is split into c
   "mac": "the-mac-address",
   "hash": "hash-for-kaa",
   "installer": "name-of-installer",
-  "installation-date": "date-of-installation",
+  "installationDate": "date-of-installation",
   "address": "location-of-installation",
   "location": {
     "long": "longitude",
     "lat": "latitude"
   },
-  "sensor-height": 0,
+  "sensorHeight": 0,
   "enabled": false,
   "status": 1,
-  "sw-version": "version-of-currents-software",
+  "swVersion": "version-of-current-software",
   "sensors": {
 
   }
