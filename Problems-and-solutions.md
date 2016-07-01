@@ -7,3 +7,23 @@ Testing was overall very simple, but Ionic's side menu didn't work with selenium
 ```
 Execute Javascript    document.getElementById('menu-button-id').click()
 ```
+
+## How to commit a file and ignore further changes
+
+To ignore:
+
+```shell
+git update-index --assume-unchanged [<file> ...]
+```
+
+To unignore:
+
+```shell
+git update-index --no-assume-unchanged [<file> ...]
+```
+
+List all ignored files:
+
+```shell
+git ls-files -v | grep '^[[:lower:]]'
+```
