@@ -4,7 +4,7 @@
 
 Instapp was a mobile application that was used by the [Field Installer](https://github.com/IoTitude/IOTCity/wiki/personas#field-installer) to install new metering units. It was programmed by using Ionic Framework.
 
-The point of Instapp was to provide a tool that the Field Installer could use in order to activate and enable the just installed [KaMU](https://github.com/IoTitude/KaMU) metering unit for reading. This was done by setting the `enabled` [parameter](Data-specification.md) of a metering unit entry to `true`. Then the [SDN](https://github.com/OverFlowJAMK) controller could check if the traffic from the KaMU should be passed down the SDN network or not.
+The point of Instapp was to provide a tool that the Field Installer could use in order to activate and enable the just installed [KaMU](https://github.com/IoTitude/KaMU) metering unit for reading. This was done by setting the `enabled` [parameter](Data-specification) of a metering unit entry to `true`. Then the [SDN](https://github.com/OverFlowJAMK) controller could check if the traffic from the KaMU should be passed down the SDN network or not.
 
 The Instapp also provided means of uninstalling a KaMU by setting `enabled` to `false`.
 
