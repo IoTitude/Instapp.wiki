@@ -8,7 +8,12 @@ Testing was overall very simple, but Ionic's side menu didn't work with selenium
 Execute Javascript    document.getElementById('menu-button-id').click()
 ```
 
+More about testing can be found in other repos under this [organization](https://github.com/IoTitude).
+
+
 ## How to commit a file and ignore further changes
+
+This was useful with the BaasBox configuration file. This way it was easy to have a template in the repo and then locally change the configuration without having git suggest you commit the changes.
 
 To ignore:
 
