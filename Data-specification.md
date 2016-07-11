@@ -22,6 +22,9 @@ Data that is stored on BaasBox and it's noSQL OrientDB. The data is split into c
   "sensors": {
 
   }
+  "activeProfiles": [
+
+  ]
 }
 ```
 
