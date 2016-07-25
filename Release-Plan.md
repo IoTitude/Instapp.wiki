@@ -39,8 +39,8 @@
 | Refactor code into proper modules | Done |
 | It is possible to read a QR code in order to find a task | Done |
 | Provide a plugin for SDN controller to check if a metering unit is enabled or not | Done |
-| Implement Design Guide principles to Instapp GUI | - |
-| Connect Instapp and BaasBox with the other sevices | - |
+| Implement Design Guide principles to Instapp GUI | Won't be done |
+| Connect Instapp and BaasBox with the other sevices | Done |
 
 ## Misc Features
 
