@@ -1,3 +1,5 @@
+These were some of the development tools used during the development of Instapp. All of them were not directly related to making the app but were used in other related areas.
+
 ## Store Git credentials
 
 You can store git credentials with
